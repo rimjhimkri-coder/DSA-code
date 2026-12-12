@@ -52,6 +52,7 @@ Journey of coding ...
 | [0405-convert-a-number-to-hexadecimal](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0412-fizz-buzz](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0412-fizz-buzz) |
 | [0709-to-lower-case](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0709-to-lower-case) |
+| [0767-reorganize-string](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0767-reorganize-string) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/rimjhimkri-coder/DSA-code/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/rimjhimkri-coder/DSA-code/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3498-reverse-degree-of-a-string](https://github.com/rimjhimkri-coder/DSA-code/tree/master/3498-reverse-degree-of-a-string) |
@@ -111,6 +112,7 @@ Journey of coding ...
 | [0242-valid-anagram](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0268-missing-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0628-maximum-product-of-three-numbers) |
+| [0767-reorganize-string](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0767-reorganize-string) |
 | [0912-sort-an-array](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0912-sort-an-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/rimjhimkri-coder/DSA-code/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/rimjhimkri-coder/DSA-code/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -121,6 +123,7 @@ Journey of coding ...
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0767-reorganize-string](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0767-reorganize-string) |
 | [0912-sort-an-array](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0912-sort-an-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/rimjhimkri-coder/DSA-code/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 ## Design
@@ -133,6 +136,7 @@ Journey of coding ...
 | ------- |
 | [0169-majority-element](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0169-majority-element) |
 | [0383-ransom-note](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0383-ransom-note) |
+| [0767-reorganize-string](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0767-reorganize-string) |
 | [0912-sort-an-array](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0912-sort-an-array) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/rimjhimkri-coder/DSA-code/tree/master/3517-smallest-palindromic-rearrangement-i) |
 ## Hash Table
@@ -147,6 +151,7 @@ Journey of coding ...
 | [0242-valid-anagram](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0268-missing-number) |
 | [0383-ransom-note](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0383-ransom-note) |
+| [0767-reorganize-string](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0767-reorganize-string) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/rimjhimkri-coder/DSA-code/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/rimjhimkri-coder/DSA-code/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/rimjhimkri-coder/DSA-code/tree/master/3471-find-the-largest-almost-missing-integer) |
@@ -330,4 +335,8 @@ Journey of coding ...
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0100-same-tree) |
+## Greedy
+|  |
+| ------- |
+| [0767-reorganize-string](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0767-reorganize-string) |
 <!---LeetCode Topics End-->
