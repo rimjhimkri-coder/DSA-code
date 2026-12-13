@@ -53,6 +53,7 @@ Journey of coding ...
 | [0412-fizz-buzz](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0412-fizz-buzz) |
 | [0709-to-lower-case](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0709-to-lower-case) |
 | [0767-reorganize-string](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0767-reorganize-string) |
+| [1844-replace-all-digits-with-characters](https://github.com/rimjhimkri-coder/DSA-code/tree/master/1844-replace-all-digits-with-characters) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/rimjhimkri-coder/DSA-code/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/rimjhimkri-coder/DSA-code/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3498-reverse-degree-of-a-string](https://github.com/rimjhimkri-coder/DSA-code/tree/master/3498-reverse-degree-of-a-string) |
