@@ -41,6 +41,7 @@ Journey of coding ...
 | [0014-longest-common-prefix](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0043-multiply-strings](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0043-multiply-strings) |
 | [0058-length-of-last-word](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0067-add-binary) |
 | [0125-valid-palindrome](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0125-valid-palindrome) |
@@ -61,6 +62,7 @@ Journey of coding ...
 ## Simulation
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0412-fizz-buzz) |
@@ -73,6 +75,7 @@ Journey of coding ...
 | [0007-reverse-integer](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0013-roman-to-integer) |
+| [0043-multiply-strings](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0043-multiply-strings) |
 | [0066-plus-one](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0070-climbing-stairs) |
