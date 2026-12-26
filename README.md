@@ -32,6 +32,7 @@ Journey of coding ...
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/rimjhimkri-coder/DSA-code/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3731-find-missing-elements](https://github.com/rimjhimkri-coder/DSA-code/tree/master/3731-find-missing-elements) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/rimjhimkri-coder/DSA-code/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3842-toggle-light-bulbs](https://github.com/rimjhimkri-coder/DSA-code/tree/master/3842-toggle-light-bulbs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/rimjhimkri-coder/DSA-code/tree/master/3875-construct-uniform-parity-array-i) |
 ## String
 |  |
@@ -70,6 +71,7 @@ Journey of coding ...
 | [1929-concatenation-of-array](https://github.com/rimjhimkri-coder/DSA-code/tree/master/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/rimjhimkri-coder/DSA-code/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [3498-reverse-degree-of-a-string](https://github.com/rimjhimkri-coder/DSA-code/tree/master/3498-reverse-degree-of-a-string) |
+| [3842-toggle-light-bulbs](https://github.com/rimjhimkri-coder/DSA-code/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
@@ -125,6 +127,7 @@ Journey of coding ...
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/rimjhimkri-coder/DSA-code/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3536-maximum-product-of-two-digits](https://github.com/rimjhimkri-coder/DSA-code/tree/master/3536-maximum-product-of-two-digits) |
 | [3731-find-missing-elements](https://github.com/rimjhimkri-coder/DSA-code/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/rimjhimkri-coder/DSA-code/tree/master/3842-toggle-light-bulbs) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -161,6 +164,7 @@ Journey of coding ...
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/rimjhimkri-coder/DSA-code/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/rimjhimkri-coder/DSA-code/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3731-find-missing-elements](https://github.com/rimjhimkri-coder/DSA-code/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/rimjhimkri-coder/DSA-code/tree/master/3842-toggle-light-bulbs) |
 ## Trie
 |  |
 | ------- |
