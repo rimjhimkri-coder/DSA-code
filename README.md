@@ -7,6 +7,7 @@ Journey of coding ...
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0001-two-sum) |
+| [0004-median-of-two-sorted-arrays](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0004-median-of-two-sorted-arrays) |
 | [0014-longest-common-prefix](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0014-longest-common-prefix) |
 | [0027-remove-element](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0027-remove-element) |
 | [0066-plus-one](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0066-plus-one) |
@@ -264,6 +265,7 @@ Journey of coding ...
 ## Divide and Conquer
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0004-median-of-two-sorted-arrays) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0169-majority-element](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0169-majority-element) |
 | [0912-sort-an-array](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0912-sort-an-array) |
@@ -274,6 +276,7 @@ Journey of coding ...
 ## Binary Search
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0004-median-of-two-sorted-arrays) |
 | [0268-missing-number](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0268-missing-number) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/rimjhimkri-coder/DSA-code/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Geometry
