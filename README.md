@@ -34,6 +34,7 @@ Journey of coding ...
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/rimjhimkri-coder/DSA-code/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3842-toggle-light-bulbs](https://github.com/rimjhimkri-coder/DSA-code/tree/master/3842-toggle-light-bulbs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/rimjhimkri-coder/DSA-code/tree/master/3875-construct-uniform-parity-array-i) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/rimjhimkri-coder/DSA-code/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## String
 |  |
 | ------- |
@@ -348,4 +349,8 @@ Journey of coding ...
 |  |
 | ------- |
 | [0767-reorganize-string](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0767-reorganize-string) |
+## Prefix Sum
+|  |
+| ------- |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/rimjhimkri-coder/DSA-code/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 <!---LeetCode Topics End-->
