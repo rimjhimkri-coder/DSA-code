@@ -28,6 +28,7 @@ Journey of coding ...
 | [1472-design-browser-history](https://github.com/rimjhimkri-coder/DSA-code/tree/master/1472-design-browser-history) |
 | [1929-concatenation-of-array](https://github.com/rimjhimkri-coder/DSA-code/tree/master/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/rimjhimkri-coder/DSA-code/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/rimjhimkri-coder/DSA-code/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/rimjhimkri-coder/DSA-code/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/rimjhimkri-coder/DSA-code/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/rimjhimkri-coder/DSA-code/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -60,6 +61,7 @@ Journey of coding ...
 | [0767-reorganize-string](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0767-reorganize-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/rimjhimkri-coder/DSA-code/tree/master/1844-replace-all-digits-with-characters) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/rimjhimkri-coder/DSA-code/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/rimjhimkri-coder/DSA-code/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/rimjhimkri-coder/DSA-code/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3498-reverse-degree-of-a-string](https://github.com/rimjhimkri-coder/DSA-code/tree/master/3498-reverse-degree-of-a-string) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/rimjhimkri-coder/DSA-code/tree/master/3517-smallest-palindromic-rearrangement-i) |
@@ -148,6 +150,7 @@ Journey of coding ...
 | [0383-ransom-note](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0383-ransom-note) |
 | [0767-reorganize-string](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0767-reorganize-string) |
 | [0912-sort-an-array](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0912-sort-an-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/rimjhimkri-coder/DSA-code/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/rimjhimkri-coder/DSA-code/tree/master/3517-smallest-palindromic-rearrangement-i) |
 ## Hash Table
 |  |
@@ -162,6 +165,7 @@ Journey of coding ...
 | [0268-missing-number](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0268-missing-number) |
 | [0383-ransom-note](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0383-ransom-note) |
 | [0767-reorganize-string](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0767-reorganize-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/rimjhimkri-coder/DSA-code/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/rimjhimkri-coder/DSA-code/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/rimjhimkri-coder/DSA-code/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/rimjhimkri-coder/DSA-code/tree/master/3471-find-the-largest-almost-missing-integer) |
