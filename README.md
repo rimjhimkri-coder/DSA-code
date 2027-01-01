@@ -282,6 +282,7 @@ Journey of coding ...
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0004-median-of-two-sorted-arrays) |
 | [0268-missing-number](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0278-first-bad-version) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/rimjhimkri-coder/DSA-code/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Geometry
 |  |
@@ -360,4 +361,8 @@ Journey of coding ...
 |  |
 | ------- |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/rimjhimkri-coder/DSA-code/tree/master/3964-minimum-lights-to-illuminate-a-road) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
