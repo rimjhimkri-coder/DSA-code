@@ -59,6 +59,7 @@ Journey of coding ...
 | [0412-fizz-buzz](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0412-fizz-buzz) |
 | [0709-to-lower-case](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0709-to-lower-case) |
 | [0767-reorganize-string](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0767-reorganize-string) |
+| [1796-second-largest-digit-in-a-string](https://github.com/rimjhimkri-coder/DSA-code/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/rimjhimkri-coder/DSA-code/tree/master/1844-replace-all-digits-with-characters) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/rimjhimkri-coder/DSA-code/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/rimjhimkri-coder/DSA-code/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -165,6 +166,7 @@ Journey of coding ...
 | [0268-missing-number](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0268-missing-number) |
 | [0383-ransom-note](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0383-ransom-note) |
 | [0767-reorganize-string](https://github.com/rimjhimkri-coder/DSA-code/tree/master/0767-reorganize-string) |
+| [1796-second-largest-digit-in-a-string](https://github.com/rimjhimkri-coder/DSA-code/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/rimjhimkri-coder/DSA-code/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/rimjhimkri-coder/DSA-code/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/rimjhimkri-coder/DSA-code/tree/master/3090-maximum-length-substring-with-two-occurrences) |
